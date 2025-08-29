@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LocalFarm Connect</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>LocalFarm Connect</h1>
+    <nav>
+      <a href="#hero">Home</a>
+      <a href="#cta">Farmers</a>
+      <a href="#products">Products</a>
+      <a href="#login">Login</a>
+    </nav>
+  </header>
+   <!--hero section-->
+  <section id="hero" class="hero">
+    <h2>Fresh Produce Directly from Local Farmers</h2>
+    <p>Affordable, eco-friendly, and straight to your table.</p>
+    <button>Browse Products</button>
+    <button>Join as a Farmer</button>
+  </section>
+   <!--features section-->
+  <section class="features">
+    <div class="feature">
+      <h3>💰 Affordable</h3>
+      <p>Buy fresh produce at fair prices directly from farmers.</p>
+    </div>
+    <div class="feature">
+      <h3>🌍 Eco-Friendly</h3>
+      <p>Support sustainable farming and reduce food waste.</p>
+    </div>
+    <div class="feature">
+      <h3>🤝 Support Local</h3>
+      <p>Empower local farmers and strengthen communities.</p>
+    </div>
+  </section>
+   <!--product section-->
+  <section class="products" id="products">
+    <h2>Featured Products</h2>
+    <div class="product-list">
+      <div class="product">
+        <img src="tomatoes.webp" alt="Tomatoes">
+        <h4>Fresh Tomatoes</h4>
+        <p>KES 50 / kg</p>
+      </div>
+      <div class="product">
+        <img src="maize.webp" alt="Maize">
+        <h4>Organic Maize</h4>
+        <p>KES 100 / kg</p>
+      </div>
+      <div class="product">
+        <img src="vegetable mix.webp" alt="Vegetables">
+        <h4>Mixed Vegetables</h4>
+        <p>KES 80 / bunch</p>
+      </div>
+    </div>
+    <button class="button">See More Products</button>
+  </section>
+
+    <!--the testimonil section-->
+  <section class="testimonial" style="padding:50px; text-align:center; background:#f8f8f8;">
+  <h2>What Farmers Say</h2>
+  <p>Hear directly from farmers about their experience.</p>
+
+  <!-- Local MP4 video -->
+  <video width="560" height="315" controls>
+    <source src="testimonial.mp4" type="video/mp4">
+    Your browser does not support the video tag.
+  </video>
+  <!--the DOM html file-->
+  <h4>LocalFarm Connect</h4>
+  <button id="buyBtn">Buy 2kg Tomatoes</button>
+  <p id="message">Waiting for action...</p>
+  <ul id="priceList"></ul>
+</section>
+
+   <!-- call to action section-->
+  <section class="cta" id="cta">
+    <h2>Are you a farmer?</h2>
+    <p>Join our platform and reach buyers directly.</p>
+    <button class="login">Sign Up Now</button>
+  </section>
+   <!--foorer section-->
+  <footer>
+    <p>&copy; 2025 LocalFarm Connect. All rights reserved.</p>
+  </footer>
+   <!--JavaScript Files -->
+
+     <script src="script.js"></script>
+</body>
+</html>
